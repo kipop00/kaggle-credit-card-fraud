@@ -4,7 +4,6 @@ Pandas-focused starter for [Playground Series – Season 6, Episode 11](https://
 
 - **Goal:** predict the probability of `is_fraud` for each `id` in the test set
 - **Metric:** ROC AUC
-- **Deadline:** 2026-11-30 (23:59 UTC)
 
 ## Setup
 
